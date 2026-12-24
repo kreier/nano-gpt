@@ -1,5 +1,7 @@
 # nanoGPT
 
+![GitHub License](https://img.shields.io/github/license/kreier/nano-gpt)
+
 Create a generative pre-trained transformer neural network following the video by Andrej Karpathy from January 2023. [ChatGPT](https://chatgpt.com/) had just been released a few weeks earlier on November 30, 2022 by OpenAI. Andrej is one of the co-founders of OpenAI. The first model, [GPT-1](https://en.wikipedia.org/wiki/GPT-1) was released in June 2018.
 
 ## Source
